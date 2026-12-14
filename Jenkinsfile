@@ -2,22 +2,22 @@ pipeline {
     agent any
 
     stages {
-        stage('Build')
+        stage('Build') {
             steps {
-                bat '"C:\\Users\\chris\\Desktop\\src\\my_pipeline\\bash.exe" build.sh'
+                bat '"C:\\Program Files\\Git\\bin\\bash.exe" build.sh'
             }
-    }
+        }
 
         stage('Test') {
             steps {
-                bat '"C:\\Users\\chris\\Desktop\\src\\my_pipeline\\bash.exe" test.sh'
+                bat '"C:\\Program Files\\Git\\bin\\bash.exe" test.sh'
             }
         }
 
         stage('Deploy') {
             steps {
-                bat '"C:\\Users\\chris\\Desktop\\src\\my_pipeline\\bash.exe" deploy.sh'
+                bat '"C:\\Program Files\\Git\\bin\\bash.exe" deploy.sh'
             }
         }
-    }    
+    }
 }
